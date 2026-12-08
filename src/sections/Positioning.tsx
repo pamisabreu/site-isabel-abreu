@@ -5,21 +5,21 @@ export default function Positioning() {
   const cards = [
     {
       n: "01",
-      label: "Pessoa física",
-      title: "Você ganha bem, mas o dinheiro some.",
-      desc: "Para profissionais que querem parar de apagar incêndio e ter clareza de para onde vai cada real.",
+      label: "Profissional liberal",
+      title: "Fatura bem, mas nunca sabe quanto sobra.",
+      desc: "Médicos, advogados, dentistas, arquitetos e quem atua como PJ: renda que varia, imposto para separar e nada de FGTS ou 13º.",
     },
     {
       n: "02",
-      label: "Empresas",
-      title: "Vende bem, mas o caixa vive no limite.",
-      desc: "Para empresários que precisam separar as contas, organizar o fluxo de caixa e crescer com segurança.",
+      label: "Empresário",
+      title: "A empresa cresce, mas o caixa vive no limite.",
+      desc: "Para quem precisa separar as contas, definir um pró-labore justo e saber quanto pode retirar sem sufocar o negócio.",
     },
     {
       n: "03",
-      label: "Futuro",
-      title: "Quer viver de renda um dia.",
-      desc: "Para quem quer transformar o salário de hoje em patrimônio e decidir com números, não com medo.",
+      label: "Patrimônio",
+      title: "Quer parar de depender do próprio trabalho.",
+      desc: "Para quem quer transformar o faturamento de hoje em patrimônio e, um dia, escolher trabalhar em vez de precisar.",
     },
   ];
 

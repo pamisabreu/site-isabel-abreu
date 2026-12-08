@@ -1,25 +1,25 @@
 import ArrowButton from "../components/ArrowButton";
 import ProgressBar from "../components/ProgressBar";
-import { AGENDAR_HREF } from "../constants/links";
+import { DIAGNOSTICO_HREF } from "../constants/links";
 
 // No estilo do slide final (CTA): fundo detalhado, 3 passos com número em círculo ouro, barra toda em ouro
 const PASSOS_PADRAO: React.ReactNode[] = [
-  "Você agenda uma conversa inicial, sem compromisso.",
-  "A gente olha os seus números juntos, com calma.",
+  "Você responde 4 perguntas rápidas.",
+  "Fazemos a sessão de diagnóstico, individual, online e sem custo.",
   <>
-    Você sai com um <b className="text-gold-light">plano claro</b> do próximo passo.
+    Se fizer sentido, você recebe um <b className="text-gold-light">plano e o meu acompanhamento</b> por 12 meses.
   </>,
 ];
 
 export default function CTAFinal({
   title = (
     <>
-      Segurança não vem do crachá. <em className="accent-dark">Vem do plano.</em>
+      Liberdade não vem do faturamento. <em className="accent-dark">Vem do plano.</em>
     </>
   ),
   passos = PASSOS_PADRAO,
-  cta = "Agendar conversa",
-  ctaHref = AGENDAR_HREF,
+  cta = "Agendar diagnóstico",
+  ctaHref = DIAGNOSTICO_HREF,
 }: {
   title?: React.ReactNode;
   passos?: React.ReactNode[];

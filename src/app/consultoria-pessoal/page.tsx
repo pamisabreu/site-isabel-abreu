@@ -3,78 +3,97 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import { CheckList, FAQ, NumberedCards, PageHeader, Section, SectionHead, Steps } from "../../components/blocks";
 import CTAFinal from "../../sections/CTAFinal";
+import { DIAGNOSTICO_HREF } from "../../constants/links";
 import Numbers from "../../sections/Numbers";
 
 export const metadata: Metadata = {
   title: "Consultoria Pessoal | Isabel Abreu",
   description:
-    "Planejamento financeiro para pessoa física: organize o orçamento, monte sua reserva e invista com um plano feito para a sua vida.",
+    "Planejamento financeiro para profissionais liberais e PJ: renda variável, retirada da PJ, impostos, reserva, proteção e investimentos em um plano só.",
 };
 
-const dores = [
+// Os 5 sinais, a consultoria de 12 meses e o FAQ vêm da landing page de tráfego
+const sinais = [
   {
-    tag: "Orçamento",
-    title: "O salário entra e some.",
-    text: "Você não sabe exatamente para onde vai o dinheiro, e o fim do mês sempre chega antes do que deveria.",
+    title: "Não sabe quanto custa o seu padrão de vida.",
+    text: "Sem esse número não existe meta de aposentadoria nem de patrimônio.",
   },
   {
-    tag: "Reserva",
-    title: "Qualquer imprevisto vira dívida.",
-    text: "Um conserto no carro ou uma consulta médica já bagunça o cartão pelos próximos meses.",
+    title: "A renda subiu. O patrimônio, não.",
+    text: "Cada aumento virou carro novo, escola mais cara, viagem maior.",
   },
   {
-    tag: "Investimentos",
-    title: "Sabe que deveria investir, mas não sabe em quê.",
-    text: "Poupança, Tesouro, CDB, ações. Muita informação e pouca clareza sobre o que faz sentido para você.",
+    title: "PJ e PF misturados na mesma conta.",
+    text: "Você não sabe se a empresa dá lucro nem quanto realmente ganha.",
+  },
+  {
+    title: "A família depende só do seu trabalho.",
+    text: "Sem reserva, seguro e sucessão, um afastamento desmonta anos de esforço.",
+  },
+  {
+    title: "Você investe, mas sem objetivo.",
+    text: "Produto bom sem plano é aposta. Investimento precisa de prazo, valor e motivo.",
   },
 ];
 
 const passos = [
   {
-    title: "Conversa inicial",
-    text: "A gente se conhece, você conta o que te incomoda hoje e onde quer chegar.",
+    title: "Responda 4 perguntas",
+    text: "Leva menos de 2 minutos e me ajuda a entender o seu momento.",
   },
   {
-    title: "Diagnóstico",
-    text: "Olhamos juntos entradas, gastos, dívidas e patrimônio. Sem julgamento, só os números.",
+    title: "Sessão de diagnóstico",
+    text: "Individual, online e sem custo. Você descobre quanto custa o seu padrão de vida, quanto tem, quanto falta e o que fazer primeiro.",
   },
   {
-    title: "Plano",
-    text: "Você recebe um plano com metas, prazos e quanto separar por mês para cada objetivo.",
+    title: "Plano com prazo e valor",
+    text: "Se fizer sentido seguirmos juntos, você recebe metas de curto, médio e longo prazo, com quanto investir por mês para cada uma.",
   },
   {
-    title: "Acompanhamento",
-    text: "Encontros periódicos para ajustar a rota quando a vida muda, porque ela sempre muda.",
+    title: "Acompanhamento por 12 meses",
+    text: "Revisamos os números todo mês, ajustamos a rota e o plano não fica na gaveta.",
   },
 ];
 
 const incluso = [
-  "Mapa completo das suas finanças",
-  "Orçamento que cabe na sua rotina",
-  "Plano para sair das dívidas, se houver",
-  "Construção da reserva de emergência",
-  "Estratégia de investimentos alinhada aos seus objetivos",
-  "Planejamento para aposentadoria e independência financeira",
-  "Organização de metas: casa, viagem, filhos, carreira",
-  "Acompanhamento e ajustes ao longo do tempo",
+  "O raio-x: quanto custa o seu padrão de vida, quanto você tem e quanto deve",
+  "O seu número para viver de renda",
+  "Metas de curto, médio e longo prazo, com valor mensal para cada uma",
+  "PJ e PF no lugar certo: pró-labore definido e contas separadas",
+  "Orçamento que funciona com renda variável",
+  "Investimentos com objetivo, cada aplicação ligada a uma meta",
+  "Família protegida com reserva, seguros e sucessão",
+  "Acompanhamento todo mês durante 12 meses",
 ];
 
 const faq = [
   {
-    q: "Preciso ganhar muito para fazer consultoria?",
-    a: "Não. O planejamento começa a partir da sua realidade. Quanto mais cedo você organiza, menos esforço é preciso depois.",
+    q: "O diagnóstico tem custo?",
+    a: "Não. O diagnóstico é gratuito e sem compromisso. Nele você descobre quanto custa o seu padrão de vida, quanto precisa para viver de renda e o que fazer primeiro. Depois eu explico como funciona o acompanhamento, e você só segue se fizer sentido.",
+  },
+  {
+    q: "Para quem é a consultoria?",
+    a: "Para profissionais e empresários de alta renda, em geral a partir de R$ 20 mil por mês na família, que sentem que o dinheiro não está construindo patrimônio ou que querem um plano claro para a aposentadoria e para proteger a família.",
+  },
+  {
+    q: "Por que contratar um planejamento se o gerente do banco é de graça?",
+    a: "O gerente cuida dos produtos do banco em que ele trabalha. O planejamento olha para a sua vida financeira inteira: quanto custa o seu padrão de vida, a empresa, a aposentadoria e a proteção da família.",
+  },
+  {
+    q: "A consultoria substitui o meu contador?",
+    a: "Não. O contador cuida das obrigações fiscais da PJ. A consultoria cuida das decisões: quanto retirar, quanto guardar, onde investir e como proteger a renda. Os dois trabalhos se completam.",
   },
   {
     q: "Você vende produtos financeiros?",
     a: "O foco é o seu plano. As recomendações são pensadas para os seus objetivos, e você entende o porquê de cada uma.",
   },
   {
-    q: "Os atendimentos são online?",
-    a: "Sim, os encontros podem ser online, o que permite atender pessoas de qualquer cidade.",
+    q: "Você atende em todo o Brasil?",
+    a: "Sim. O diagnóstico e o acompanhamento são individuais e online, então atendo pessoas de qualquer cidade.",
   },
   {
-    q: "E se eu estiver endividada ou endividado?",
-    a: "Esse é um ótimo momento para começar. O primeiro passo do plano é justamente organizar e negociar o que está pesando.",
+    q: "Vou ser pressionado a contratar?",
+    a: "Não. Se a consultoria não fizer sentido para o seu momento, eu digo com sinceridade e você sai da conversa com orientações para dar o primeiro passo sozinho.",
   },
 ];
 
@@ -84,13 +103,15 @@ export default function ConsultoriaPessoalPage() {
       <Navbar />
       <main>
         <PageHeader
-          eyebrow="Consultoria pessoal · Pessoa física"
+          eyebrow="Consultoria pessoal · Profissionais liberais e PJ"
           title={
             <>
-              Seu dinheiro com <em className="accent">clareza e plano.</em>
+              Sua renda é alta. <em className="accent">Seu plano precisa ser também.</em>
             </>
           }
-          intro="Planejamento financeiro feito para a sua vida, não para uma planilha genérica. A gente organiza o presente para você decidir o futuro com calma."
+          intro="Para médicos, advogados, dentistas, arquitetos, consultores e quem atua como PJ. A gente organiza a renda que varia, separa o que é da empresa e o que é da casa e transforma o que você fatura em patrimônio."
+          cta="Agendar diagnóstico"
+          ctaHref={DIAGNOSTICO_HREF}
         />
 
         <Section>
@@ -98,18 +119,18 @@ export default function ConsultoriaPessoalPage() {
             eyebrow="Você se reconhece?"
             title={
               <>
-                Não é falta de esforço. <em className="accent">É falta de plano.</em>
+                5 sinais de que você ganha bem, mas está <em className="accent">desprotegido.</em>
               </>
             }
           />
-          <NumberedCards items={dores} />
+          <NumberedCards items={sinais} />
         </Section>
 
         <Steps
           eyebrow="Como funciona"
           title={
             <>
-              Do diagnóstico ao <em className="accent-dark">acompanhamento.</em>
+              Tudo começa com <em className="accent-dark">uma conversa.</em>
             </>
           }
           steps={passos}
@@ -117,10 +138,10 @@ export default function ConsultoriaPessoalPage() {
 
         <Section>
           <SectionHead
-            eyebrow="O que está incluso"
+            eyebrow="A consultoria"
             title={
               <>
-                Tudo o que você precisa para <em className="accent">sair do improviso.</em>
+                12 meses para colocar o seu dinheiro <em className="accent">no rumo certo.</em>
               </>
             }
           />

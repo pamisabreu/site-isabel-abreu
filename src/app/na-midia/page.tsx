@@ -44,6 +44,7 @@ export default function NaMidiaPage() {
           }
         />
 
+        {materias.length > 0 && (
         <Section className="pt-0 md:pt-0">
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {materias.map((m) => (
@@ -53,6 +54,7 @@ export default function NaMidiaPage() {
             ))}
           </ul>
         </Section>
+        )}
 
         <Section className="border-t border-line bg-surface">
           <div className="grid items-end gap-10 lg:grid-cols-2">

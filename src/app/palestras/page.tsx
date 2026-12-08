@@ -8,7 +8,7 @@ import { PALESTRAS_HREF } from "../../constants/links";
 export const metadata: Metadata = {
   title: "Palestras | Isabel Abreu",
   description:
-    "Palestras de educação financeira para empresas, eventos e instituições, com linguagem leve e números que todo mundo entende.",
+    "Palestras de finanças para lideranças, equipes, associações profissionais e eventos, com linguagem leve e números que todo mundo entende.",
 };
 
 const temas = [
@@ -18,19 +18,19 @@ const temas = [
     text: "Como o estresse financeiro afeta a produtividade e quais hábitos simples ajudam a equipe a sair do aperto.",
   },
   {
-    tag: "Aposentadoria",
-    title: "Emprego fixo não é plano de aposentadoria",
-    text: "Por que a carteira assinada não garante o futuro e como começar a construir patrimônio com o salário de hoje.",
+    tag: "Liderança",
+    title: "Finanças para quem decide",
+    text: "Caixa, margem, pró-labore e capital de giro explicados para sócios e gestores, com números do dia a dia do negócio.",
   },
   {
-    tag: "Comportamento",
-    title: "Bets, crédito fácil e o hábito do “só dessa vez”",
-    text: "Uma conversa sem julgamento sobre apostas, parcelamentos e o efeito dos pequenos gastos no orçamento.",
+    tag: "Profissionais liberais",
+    title: "Fatura bem, mas não sobra",
+    text: "Para associações e conselhos profissionais: renda variável, impostos, aposentadoria sem FGTS e o custo de vida que sobe junto com a renda.",
   },
   {
-    tag: "Investimentos",
-    title: "Da reserva de emergência ao primeiro investimento",
-    text: "O caminho prático para organizar o orçamento, montar a reserva e entender as opções de investimento.",
+    tag: "Patrimônio",
+    title: "Da renda ao patrimônio",
+    text: "O caminho prático para organizar a renda, montar a reserva e começar a investir com um plano.",
   },
 ];
 
@@ -62,7 +62,7 @@ const passos = [
 const faq = [
   {
     q: "Para que tipo de público são as palestras?",
-    a: "Equipes de empresas, eventos corporativos, escolas, universidades e instituições. A linguagem é ajustada para cada público.",
+    a: "Lideranças e equipes de empresas, associações e conselhos profissionais, eventos corporativos e universidades. A linguagem é ajustada para cada público.",
   },
   {
     q: "É possível criar um tema sob medida?",
@@ -86,7 +86,7 @@ export default function PalestrasPage() {
               Educação financeira <em className="accent">que todo mundo entende.</em>
             </>
           }
-          intro="Palestras leves e diretas, com números concretos e sem jargão, para equipes, eventos e instituições que querem falar de dinheiro sem tabu."
+          intro="Palestras leves e diretas, com números concretos e sem jargão, para lideranças, equipes, associações profissionais e eventos que querem falar de dinheiro sem tabu."
           cta="Solicitar proposta"
           ctaHref={PALESTRAS_HREF}
         />

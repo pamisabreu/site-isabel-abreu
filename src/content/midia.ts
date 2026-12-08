@@ -19,15 +19,52 @@ export type Materia = {
   imagem?: string;
 };
 
-// ATENÇÃO: matérias PROVISÓRIAS, só para o layout ficar completo.
-// Trocar pelos títulos, datas e links reais antes de divulgar o site.
+// Exemplo:
+//   { veiculo: "CNN", tipo: "TV", titulo: "Como sair das dívidas do cartão", data: "2026-09-10", link: "https://..." },
 export const MATERIAS: Materia[] = [
-  { veiculo: "SBT", tipo: "TV", titulo: "Bets: quando a aposta vira a primeira conta do mês", data: "2026-09-10", link: "" },
-  { veiculo: "Globo", tipo: "TV", titulo: "Como usar o 13º salário para sair das dívidas", data: "2026-08-22", link: "" },
-  { veiculo: "CBN", tipo: "Rádio", titulo: "Tesouro IPCA+: vale a pena investir agora?", data: "2026-07-15", link: "" },
-  { veiculo: "Record", tipo: "TV", titulo: "Endividamento das famílias: por onde começar a organizar", data: "2026-06-03", link: "" },
-  { veiculo: "CBN", tipo: "Rádio", titulo: "Reserva de emergência: quanto guardar e onde deixar o dinheiro", data: "2026-05-12", link: "" },
-  { veiculo: "SBT", tipo: "TV", titulo: "Inflação e salário: o que muda no orçamento de casa", data: "2026-04-08", link: "" },
+  {
+    veiculo: "EmpoderAção",
+    tipo: "Podcast",
+    titulo: "As bets saíram do ar. O vício não.",
+    data: "2026-10-06",
+    link: "https://www.instagram.com/isabreu.co/reel/DeKDpOlgaf8/",
+  },
+  {
+    veiculo: "PEGN",
+    tipo: "Portal",
+    titulo: "Casas Bahia: quais são os riscos de vender pelo marketplace da varejista em recuperação judicial?",
+    data: "2026-08-17",
+    link: "https://revistapegn.globo.com/gestao/noticia/2026/08/casas-bahia-quais-sao-os-riscos-de-vender-pelo-marketplace-da-varejista-em-recuperacao-judicial.ghtml",
+  },
+  {
+    veiculo: "CBN Rio Branco",
+    tipo: "Rádio",
+    titulo: "Dia do Estagiário: quais lições de finanças eles podem aprender?",
+    data: "2026-08-18",
+    link: "https://www.instagram.com/kbcomunicacao/reel/DcMNtXjKyQX/",
+  },
+  {
+    veiculo: "O Povo News",
+    tipo: "TV",
+    titulo: "Casas Bahia pede recuperação judicial",
+    data: "2026-08-18",
+    link: "https://www.instagram.com/kbcomunicacao/reel/DcLuH9qKBtr/",
+  },
 ];
 
-export const VEICULOS = Array.from(new Set(MATERIAS.map((m) => m.veiculo)));
+// Veículos em que a Isabel já falou sobre dinheiro (aparecem na home e no topo de /na-midia)
+export const VEICULOS = [
+  "CNN",
+  "O Globo",
+  "SBT News",
+  "Record News",
+  "Band",
+  "RedeTV",
+  "Jovem Pan",
+  "CBN",
+  "TV Globo · Inter TV",
+  "BandNews FM",
+  "Rádio Record",
+  "O Dia",
+  "O Povo News",
+];

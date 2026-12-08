@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AGENDAR_HREF, NAV_LINKS, externo } from "../constants/links";
+import Simbolo from "./Simbolo";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -26,12 +27,15 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
         {/* LOGO */}
-        <Link href="/" className="flex flex-col leading-none" onClick={() => setOpen(false)}>
-          <span className="font-serif text-2xl font-medium tracking-tight text-navy">
-            Isabel <em className="accent">Abreu</em>
-          </span>
-          <span className="mt-1 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-gold">
-            Economista
+        <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
+          <Simbolo className="h-11 w-11 text-navy" />
+          <span className="flex flex-col leading-none">
+            <span className="font-serif text-2xl font-medium tracking-tight text-navy">
+              Isabel <em className="accent">Abreu</em>
+            </span>
+            <span className="mt-1 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-gold">
+              Economista
+            </span>
           </span>
         </Link>
 

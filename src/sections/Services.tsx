@@ -5,22 +5,22 @@ export default function Services() {
     {
       n: "01",
       name: "Consultoria Pessoal",
-      desc: "Diagnóstico dos seus números, reserva de emergência, organização do orçamento e um plano de investimentos que cabe na sua vida.",
-      tag: "Pessoa física",
+      desc: "Renda variável organizada, retirada da PJ e impostos no lugar, reserva, proteção da renda e um plano de investimentos até a independência financeira.",
+      tag: "Profissionais e PJ",
       href: "/consultoria-pessoal",
     },
     {
       n: "02",
       name: "Para Empresas",
-      desc: "Separação das contas, fluxo de caixa, precificação e rotinas financeiras para o negócio crescer sem sufoco.",
-      tag: "Pessoa jurídica",
+      desc: "Separação das contas, fluxo de caixa, precificação, pró-labore e indicadores para o negócio crescer com lucro, não só com faturamento.",
+      tag: "Empresários",
       href: "/para-empresas",
     },
     {
       n: "03",
       name: "Palestras",
-      desc: "Educação financeira para equipes e eventos, com linguagem leve, exemplos reais e números que todo mundo entende.",
-      tag: "Empresas e eventos",
+      desc: "Para lideranças, associações profissionais e equipes: finanças com números reais, sem jargão e sem tabu.",
+      tag: "Empresas e associações",
       href: "/palestras",
     },
   ];

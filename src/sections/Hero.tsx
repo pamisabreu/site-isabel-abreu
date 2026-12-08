@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import ArrowButton from "../components/ArrowButton";
-import { AGENDAR_HREF, INSTAGRAM } from "../constants/links";
+import { DIAGNOSTICO_HREF, INSTAGRAM } from "../constants/links";
 import foto from "../assets/profissionalisa.jpeg";
 
 export default function Hero() {
@@ -13,18 +13,18 @@ export default function Hero() {
           <span className="eyebrow mb-8">Isabel Abreu · Economista</span>
 
           <h1 className="text-[clamp(2.75rem,6.5vw,5.5rem)] leading-[1.02]">
-            Menos improviso, <em className="accent">mais liberdade</em> com o seu dinheiro.
+            Você trabalha muito. <em className="accent">Agora é hora de decidir o que o seu dinheiro faz.</em>
           </h1>
 
           <span className="my-10 block h-1 w-16 rounded-full bg-gold" />
 
           <p className="max-w-lg text-lg leading-relaxed text-warm-gray">
-            Planejamento financeiro próximo, firme e sem julgamento. Para quem trabalha muito,
-            ganha bem e ainda sente que o dinheiro escapa no fim do mês.
+            O dinheiro da empresa e o da casa, finalmente no mesmo plano. Planejamento financeiro
+            para profissionais liberais e empresários, com números na mesa e sem julgamento.
           </p>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-6">
-            <ArrowButton href={AGENDAR_HREF}>Agendar conversa</ArrowButton>
+            <ArrowButton href={DIAGNOSTICO_HREF}>Agendar diagnóstico</ArrowButton>
             <Link
               href="#como-funciona"
               className="text-sm font-semibold text-navy underline decoration-gold decoration-2 underline-offset-8 transition-colors hover:text-terracotta"
@@ -32,6 +32,14 @@ export default function Hero() {
               Conheça o trabalho
             </Link>
           </div>
+          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-warm-gray">
+            {["Atendimento individual e reservado", "Online, em todo o Brasil", "Poucas famílias por mês"].map((t) => (
+              <li key={t} className="flex items-center gap-2">
+                <span aria-hidden="true" className="font-bold text-gold">✓</span>
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* FOTO com o círculo ouro claro cortado, assinatura dos carrosséis */}
@@ -61,11 +69,10 @@ export default function Hero() {
           </Link>
 
           <div className="absolute -bottom-6 right-4 flex items-center gap-3 rounded-2xl border border-line bg-surface px-5 py-4 shadow-[0_18px_40px_-24px_rgba(15,30,51,0.35)] md:right-8">
-            <span className="font-serif text-4xl font-light italic leading-none text-gold">01</span>
+            <span className="font-serif text-4xl font-medium leading-none text-navy">+150</span>
             <span className="text-sm leading-snug text-graphite">
-              Primeiro passo:
-              <br />
-              <b className="text-navy">entender os seus números</b>
+              profissionais, empresários
+              <br />e famílias com controle do futuro
             </span>
           </div>
         </div>

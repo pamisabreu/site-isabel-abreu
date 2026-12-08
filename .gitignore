@@ -2,3 +2,5 @@ node_modules
 .next
 .env*
 *.tsbuildinfo
+/out
+next-env.d.ts

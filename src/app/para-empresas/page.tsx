@@ -8,7 +8,7 @@ import { EMPRESAS_HREF } from "../../constants/links";
 export const metadata: Metadata = {
   title: "Consultoria para Empresas | Isabel Abreu",
   description:
-    "Organização financeira para empresas: fluxo de caixa, separação das contas, precificação e rotinas para crescer com segurança.",
+    "Organização financeira para donos de pequenas e médias empresas: fluxo de caixa, separação das contas, pró-labore, precificação e indicadores para crescer com lucro.",
 };
 
 const dores = [
@@ -56,7 +56,7 @@ const incluso = [
   "Cálculo de ponto de equilíbrio",
   "Planejamento de capital de giro e reserva da empresa",
   "Indicadores mensais fáceis de acompanhar",
-  "Educação financeira para a equipe, se fizer sentido",
+  "Patrimônio do sócio protegido do risco do negócio",
 ];
 
 const faq = [
@@ -67,6 +67,10 @@ const faq = [
   {
     q: "Substitui a contabilidade?",
     a: "Não. A contabilidade cuida das obrigações fiscais. A consultoria cuida da gestão: entender os números e decidir melhor.",
+  },
+  {
+    q: "Você também cuida das finanças pessoais do sócio?",
+    a: "Sim. Na maioria dos casos a empresa e a casa estão ligadas, então os dois planos são montados juntos, cada um com o seu caixa.",
   },
   {
     q: "Preciso de um sistema específico?",
@@ -87,7 +91,7 @@ export default function ParaEmpresasPage() {
             </>
           }
           ctaHref={EMPRESAS_HREF}
-          intro="Organização financeira para o seu negócio crescer sem sufoco: caixa sob controle, preço certo e decisões tomadas com números na mesa."
+          intro="Para donos de pequenas e médias empresas que cresceram e sentem que a parte financeira não acompanhou: caixa sob controle, preço certo, pró-labore definido e decisões com números na mesa."
         />
 
         <Section>

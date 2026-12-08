@@ -8,7 +8,9 @@ import Services from "../sections/Services";
 import Differentiators from "../sections/Differentiators";
 import Manifesto from "../sections/Manifesto";
 import BlogPreview from "../sections/BlogPreview";
-import CTAFinal from "../sections/CTAFinal";
+import Publico from "../sections/Publico";
+import Sobre from "../sections/Sobre";
+import Diagnostico from "../sections/Diagnostico";
 
 export default function HomePage() {
   return (
@@ -18,13 +20,15 @@ export default function HomePage() {
       <main>
         <Hero />
         <TrustBand />
+        <Publico />
         <Positioning />
         <Numbers />
         <Services />
         <Differentiators />
+        <Sobre />
         <Manifesto />
         <BlogPreview />
-        <CTAFinal />
+        <Diagnostico />
       </main>
 
       <Footer />

@@ -17,9 +17,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Isabel Abreu | Economista e Planejadora Financeira",
+  title: "Isabel Abreu | Planejamento Financeiro para Profissionais e Empresários",
   description:
-    "Planejamento financeiro sem julgamento, para você sair do improviso e decidir com números. Consultoria pessoal, empresas e palestras.",
+    "Economista que organiza as finanças de profissionais liberais e empresários: renda variável, pró-labore, caixa da empresa e patrimônio da família em um plano só.",
 };
 
 export default function RootLayout({

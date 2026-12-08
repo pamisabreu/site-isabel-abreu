@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AGENDAR_HREF, EMAIL, INSTAGRAM, NAV_LINKS, WHATSAPP } from "../constants/links";
+import Simbolo from "./Simbolo";
 
 export default function Footer() {
   return (
@@ -8,8 +9,11 @@ export default function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
           {/* ASSINATURA */}
           <div className="flex flex-col gap-2">
-            <span className="font-serif text-3xl font-medium text-cream">
-              Isabel <em className="accent-dark">Abreu</em>
+            <span className="flex items-center gap-4">
+              <Simbolo className="h-14 w-14 text-cream" />
+              <span className="font-serif text-3xl font-medium text-cream">
+                Isabel <em className="accent-dark">Abreu</em>
+              </span>
             </span>
             <span className="text-sm text-cream/60">Economista e Planejadora Financeira</span>
             <Link

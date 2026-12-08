@@ -3,15 +3,15 @@ export default function Differentiators() {
   const items = [
     {
       title: "Sem julgamento",
-      text: "Ninguém aqui vai apontar o dedo para o seu cartão de crédito. A gente parte de onde você está.",
+      text: "Ninguém aqui vai apontar o dedo para as suas escolhas. A gente parte de onde você está, mesmo que a renda alta ainda não tenha virado patrimônio.",
     },
     {
       title: "Com números de verdade",
       text: "Cada recomendação vem com a conta junto, para você entender o porquê e decidir com segurança.",
     },
     {
-      title: "Visão integrada",
-      text: "Finanças pessoais, do negócio e comportamento olhados juntos, em um único plano coerente.",
+      title: "Empresa e família no mesmo plano",
+      text: "O dinheiro do CNPJ e o do CPF olhados juntos, para que uma decisão não atropele a outra.",
     },
     {
       title: "Presença contínua",
